@@ -1,0 +1,218 @@
+country,event_drought,event_flood,event_storm,event_temperature,event_wildfire,event_landslide,events_total
+Afghanistan,6,30,4,4,0,12,56
+Albania,1,12,2,3,1,1,20
+Algeria,0,31,3,2,0,1,37
+American Samoa,0,1,1,0,0,0,2
+Angola,7,19,0,0,0,0,26
+Anguilla,0,0,3,0,0,0,3
+Antigua and Barbuda,1,0,7,0,0,0,8
+Argentina,1,35,19,4,1,4,64
+Armenia,1,2,4,1,0,1,9
+Australia,2,22,25,4,23,1,77
+Austria,0,4,2,0,0,2,8
+Azerbaijan,0,5,0,0,0,0,5
+Bahamas,0,1,10,0,0,0,11
+Bangladesh,3,47,53,10,0,5,118
+Barbados,0,2,5,0,0,0,7
+Belarus,0,3,1,5,0,0,9
+Belgium,0,9,5,0,0,0,14
+Belize,0,4,9,0,0,0,13
+Benin,2,17,1,0,2,0,22
+Bermuda,0,0,1,0,0,0,1
+Bhutan,0,2,1,0,0,0,3
+Bolivia,10,33,2,3,4,7,59
+Bosnia and Herzegovina,1,8,1,2,0,1,13
+Botswana,6,9,1,0,0,0,16
+Brazil,10,49,16,1,2,13,91
+British Virgin Islands,0,0,1,0,0,0,1
+Brunei,0,0,0,0,0,0,0
+Bulgaria,0,7,3,3,2,0,15
+Burkina Faso,10,18,0,0,0,0,28
+Burundi,4,16,6,0,0,3,29
+Cambodia,5,16,3,0,0,0,24
+Cameroon,3,14,0,0,0,1,18
+Canada,2,23,16,1,17,2,61
+Cape Verde,3,1,2,0,0,0,6
+Cayman Islands,0,0,1,0,0,0,1
+Central African Republic,0,16,8,0,2,0,26
+Chad,8,14,3,0,0,1,26
+Chile,1,22,9,4,8,3,47
+China,21,46,39,7,4,24,141
+Colombia,1,36,8,0,2,18,65
+Comoros,0,2,6,0,0,0,8
+Congo,0,10,0,0,0,1,11
+Costa Rica,0,21,9,0,1,1,32
+Cote d'Ivoire,0,8,0,0,0,1,9
+Croatia,0,9,1,1,2,0,13
+Cuba,2,21,26,0,0,0,49
+Cyprus,0,0,3,2,0,0,5
+Czechia,0,7,3,0,0,0,10
+Czechoslovakia,0,0,1,0,0,0,1
+Democratic Republic of Congo,2,21,4,0,3,5,35
+Denmark,0,0,0,0,0,0,0
+Djibouti,9,9,2,0,0,0,20
+Dominica,0,0,9,0,0,0,9
+Dominican Republic,1,19,20,0,0,0,40
+Ecuador,4,25,0,0,2,6,37
+Egypt,0,8,7,2,0,0,17
+El Salvador,3,13,12,0,0,1,29
+Eritrea,3,1,1,0,0,0,5
+Estonia,0,0,1,0,0,0,1
+Eswatini,5,3,3,0,1,0,12
+Ethiopia,15,29,0,0,1,3,48
+Fiji,3,7,28,0,0,0,38
+Finland,0,1,0,0,0,0,1
+France,0,21,18,2,7,4,52
+French Guiana,0,2,0,0,0,1,3
+French Polynesia,0,1,2,0,0,1,4
+Gabon,0,2,2,0,0,0,4
+Gambia,5,9,5,0,1,0,20
+Georgia,1,13,3,0,0,0,17
+Germany,0,8,11,1,0,0,20
+Ghana,2,18,1,0,1,0,22
+Greece,0,15,3,1,7,0,26
+Grenada,0,0,3,0,0,0,3
+Guadeloupe,0,0,5,0,0,0,5
+Guam,0,0,5,0,0,0,5
+Guatemala,6,18,12,3,0,7,46
+Guinea,0,13,0,0,1,1,15
+Guinea-Bissau,2,3,3,0,1,0,9
+Guyana,1,7,0,0,0,0,8
+Haiti,8,26,23,0,0,1,58
+Honduras,10,24,14,0,0,0,48
+Hong Kong,0,17,34,1,2,5,59
+Hungary,0,11,4,1,0,0,16
+Iceland,0,1,0,0,0,1,2
+India,11,59,58,4,0,13,145
+Indonesia,7,47,8,0,7,27,96
+Iran,2,30,7,0,0,3,42
+Iraq,1,11,0,0,0,0,12
+Ireland,0,4,1,0,0,0,5
+Isle of Man,0,0,0,0,0,0,0
+Israel,0,1,3,0,4,1,9
+Italy,0,25,11,0,2,8,46
+Jamaica,2,8,19,0,0,0,29
+Japan,0,32,51,10,1,7,101
+Jordan,2,5,2,1,0,0,10
+Kazakhstan,0,13,0,3,1,0,17
+Kenya,16,25,0,0,0,3,44
+Kiribati,1,2,2,0,0,0,5
+Kuwait,0,1,0,0,0,0,1
+Kyrgyzstan,1,4,1,1,0,6,13
+Laos,3,21,7,0,0,0,31
+Latvia,0,0,0,0,0,0,0
+Lebanon,0,2,4,0,1,0,7
+Lesotho,9,3,4,0,0,0,16
+Liberia,0,6,2,1,0,0,9
+Libya,0,2,0,0,0,0,2
+Lithuania,0,0,1,0,0,0,1
+Luxembourg,0,0,1,0,0,0,1
+Macao,0,0,2,0,0,0,2
+Madagascar,10,7,37,0,0,0,54
+Malawi,8,28,3,0,0,1,40
+Malaysia,2,30,7,0,1,3,43
+Maldives,0,3,1,0,0,0,4
+Mali,7,19,0,0,0,0,26
+Marshall Islands,2,2,1,0,0,0,5
+Martinique,0,0,8,0,0,0,8
+Mauritania,13,15,3,0,0,0,31
+Mauritius,0,1,12,0,0,0,13
+Mexico,2,31,36,2,0,2,73
+Micronesia,2,0,6,0,0,0,8
+Moldova,2,7,2,2,0,0,13
+Mongolia,1,6,6,5,1,0,19
+Montenegro,0,3,0,1,1,0,5
+Montserrat,0,0,1,0,0,0,1
+Morocco,2,17,1,4,0,1,25
+Mozambique,12,26,16,0,1,2,57
+Myanmar,0,23,15,0,2,7,47
+Namibia,7,13,0,0,0,0,20
+Nepal,4,31,4,3,2,9,53
+Netherlands,0,3,3,0,0,0,6
+Netherlands Antilles,0,0,1,0,0,0,1
+New Caledonia,0,0,2,0,0,0,2
+New Zealand,0,26,14,0,2,1,43
+Nicaragua,5,19,18,0,1,1,44
+Niger,12,23,1,0,0,0,36
+Nigeria,1,25,4,0,0,2,32
+North Korea,3,20,8,1,0,0,32
+North Macedonia,1,9,1,4,1,0,16
+Northern Mariana Islands,0,0,3,0,0,0,3
+Norway,0,3,2,0,0,2,7
+Oman,0,2,5,0,0,0,7
+Pakistan,2,39,17,5,0,9,72
+Palau,1,0,1,0,0,0,2
+Palestine,0,3,2,1,0,0,6
+Panama,1,26,7,0,1,0,35
+Papua New Guinea,3,15,5,0,1,6,30
+Paraguay,7,19,8,0,2,0,36
+Peru,5,35,2,11,1,16,70
+Philippines,8,44,60,0,1,15,128
+Poland,0,13,9,0,0,0,22
+Portugal,0,11,6,0,6,1,24
+Puerto Rico,0,4,8,0,0,0,12
+Qatar,0,1,0,0,0,0,1
+Reunion,0,0,8,0,0,0,8
+Romania,0,26,7,7,0,1,41
+Russia,1,24,8,10,7,3,53
+Rwanda,6,13,1,0,0,4,24
+Saint Barthelemy,0,0,0,0,0,0,0
+"Saint Helena, Ascension and Tristan da Cunha",0,0,1,0,0,0,1
+Saint Kitts and Nevis,0,0,5,0,0,0,5
+Saint Lucia,0,2,6,0,0,1,9
+Saint Martin (French Part),0,0,1,0,0,0,1
+Saint Vincent and the Grenadines,0,6,6,0,0,0,12
+Samoa,0,0,6,0,1,0,7
+Sao Tome and Principe,1,0,0,0,0,0,1
+Saudi Arabia,0,12,1,0,0,0,13
+Senegal,8,20,2,0,0,0,30
+Serbia,0,9,0,3,0,0,12
+Serbia-Montenegro,0,6,1,1,1,0,9
+Seychelles,0,2,2,0,0,0,4
+Sierra Leone,0,7,2,0,1,2,12
+Sint Maarten (Dutch part),0,0,1,0,0,0,1
+Slovakia,0,6,1,1,0,0,8
+Slovenia,0,2,1,1,0,0,4
+Solomon Islands,1,5,12,0,0,0,18
+Somalia,12,25,5,0,0,0,42
+South Africa,7,25,17,1,6,0,56
+South Korea,1,26,33,0,4,3,67
+South Sudan,2,7,0,0,1,0,10
+Soviet Union,1,7,1,0,0,1,10
+Spain,1,18,6,2,9,1,37
+Sri Lanka,9,41,11,0,0,2,63
+Sudan,8,26,1,0,0,0,35
+Suriname,0,3,0,0,0,0,3
+Sweden,0,0,0,0,0,1,1
+Switzerland,0,3,7,0,0,5,15
+Syria,2,3,3,0,1,1,10
+Taiwan,0,7,26,0,0,1,34
+Tajikistan,2,23,2,2,0,5,34
+Tanzania,10,30,5,0,0,1,46
+Thailand,6,34,20,1,0,3,64
+Timor,1,4,1,0,0,0,6
+Togo,2,10,1,0,0,0,13
+Tonga,0,0,12,0,0,0,12
+Trinidad and Tobago,0,3,3,0,0,1,7
+Tunisia,1,12,0,0,1,0,14
+Turkey,0,20,5,3,3,8,39
+Turkmenistan,0,1,0,0,0,0,1
+Turks and Caicos Islands,0,0,3,0,0,0,3
+Tuvalu,0,0,5,0,0,0,5
+Uganda,9,16,4,0,0,5,34
+Ukraine,0,13,4,2,1,0,20
+United Arab Emirates,0,1,0,0,0,0,1
+United Kingdom,0,18,12,1,0,0,31
+United States,0,35,44,1,27,4,111
+United States Virgin Islands,0,0,2,0,0,0,2
+Uruguay,1,16,7,2,0,0,26
+Uzbekistan,1,2,0,0,0,0,3
+Vanuatu,0,2,13,0,0,1,16
+Venezuela,0,21,2,0,0,3,26
+Vietnam,6,35,43,0,0,4,88
+Wallis and Futuna,0,0,2,0,0,0,2
+World,61,73,86,38,48,55,361
+Yemen,0,16,2,0,0,2,20
+Yugoslavia,0,4,0,0,0,0,4
+Zambia,4,16,0,0,0,1,21
+Zimbabwe,7,7,4,0,0,0,18
